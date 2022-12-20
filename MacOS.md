@@ -1,4 +1,5 @@
 # MacOS Setup
+These are some steps I have needed to take to get my system setup the way I like.
 
 ## Bash 
 ### Tab Completion
