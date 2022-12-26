@@ -13,3 +13,8 @@ Can enable password-less logins to a remote server by copying ssh key to the rem
 ```bash
 ssh-copy-id -i ~/.ssh/id_rsa.pub adam@REMOTE_IP
 ```
+
+## tmux
+```bash
+brew install tmux
+```
