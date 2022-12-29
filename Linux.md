@@ -22,6 +22,7 @@ sudo snap install \
 ```bash
 sudo apt install \
     build-essential \
+    curl \
     emacs \
     git \
     htop \
