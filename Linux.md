@@ -32,8 +32,8 @@ sudo apt install \
 2. `sudo apt purge nvidia*` if there were any drivers already installed on the machine.
 3. Reboot machine and enter TTY terminal with <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F2</kbd>
 4. Run the script:
-```bash
-cd ~/Downloads
-sudo ./NVIDIA-Linux-x86_64-525.60.11.run  # Whatever your file is named
-```
+    ```bash
+    cd ~/Downloads
+    sudo ./NVIDIA-Linux-x86_64-525.60.11.run  # Whatever your file is named
+    ```
 5. Follow the prompts until it succeeds, and reboot.
