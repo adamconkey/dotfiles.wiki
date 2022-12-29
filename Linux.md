@@ -26,7 +26,8 @@ sudo apt install \
     emacs \
     git \
     htop \
-    tmux
+    tmux \
+    xclip
 ```
 
 ## NVIDIA Driver
@@ -40,3 +41,8 @@ sudo apt install \
     sudo ./NVIDIA-Linux-x86_64-525.60.11.run
     ```
 5. Follow the prompts until it succeeds, and reboot.
+
+## SSH Keys
+1. Do `ssh-keygen` and follow prompts, use defaults.
+2. Copy public key to clipboard: `xclip -sel c < ~/.ssh/id_rsa.pub`
+3. Add the key where you need it, e.g. GitHub
