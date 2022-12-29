@@ -17,3 +17,12 @@ sudo snap install \
     slack \
     spotify
 ```
+
+## `apt` Installs
+```bash
+sudo apt install \
+    emacs \
+    git \
+    htop \
+    tmux
+```
