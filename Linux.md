@@ -10,3 +10,10 @@ cd ~/Downloads
 wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
 sudo dpkg -i google-chrome-stable_current.amd64.deb
 ```
+
+## `snap` Installs
+```bash
+sudo snap install \
+    slack \
+    spotify
+```
