@@ -21,6 +21,7 @@ sudo snap install \
 ## `apt` Installs
 ```bash
 sudo apt install \
+    build-essential \
     emacs \
     git \
     htop \
@@ -34,6 +35,7 @@ sudo apt install \
 4. Run the script:
     ```bash
     cd ~/Downloads
-    sudo ./NVIDIA-Linux-x86_64-525.60.11.run  # Whatever your file is named
+    sudo chmod +x NVIDIA-Linux-x86_64-525.60.11.run  # Whatever your file is named
+    sudo ./NVIDIA-Linux-x86_64-525.60.11.run
     ```
 5. Follow the prompts until it succeeds, and reboot.
