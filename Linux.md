@@ -31,6 +31,11 @@ sudo apt install \
     xclip
 ```
 
+### `cargo` Installs
+```bash
+cargo install dutree
+```
+
 ### `exa` (pretty `ls`)
 ```bash
 sudo add-apt-repository ppa:spvkgn/exa
