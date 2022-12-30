@@ -24,7 +24,6 @@ sudo snap install emacs --classic
 sudo apt install \
     build-essential \
     curl \
-    emacs \
     git \
     htop \
     tmux \
