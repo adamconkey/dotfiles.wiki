@@ -13,9 +13,7 @@ sudo dpkg -i google-chrome-stable_current.amd64.deb
 
 ## `snap` Installs
 ```bash
-sudo snap install \
-    slack \
-    spotify
+sudo snap install slack spotify
 sudo snap install emacs --classic
 ```
 
@@ -26,6 +24,7 @@ sudo apt install \
     curl \
     git \
     htop \
+    texlive-full \
     tmux \
     xclip
 ```
