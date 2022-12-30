@@ -22,6 +22,7 @@ sudo snap install emacs --classic
 ```bash
 sudo apt install \
     build-essential \
+    cargo \
     curl \
     git \
     htop \
