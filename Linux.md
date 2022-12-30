@@ -4,20 +4,21 @@
 
 I use [balenaEtcher](https://www.balena.io/etcher/) on MacOS to write a disk image to a USB flash drive.
 
-## Install Chrome
+## Install Software
+### Install Chrome
 ```bash
 cd ~/Downloads
 wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
 sudo dpkg -i google-chrome-stable_current.amd64.deb
 ```
 
-## `snap` Installs
+### `snap` Installs
 ```bash
 sudo snap install slack spotify
 sudo snap install emacs --classic
 ```
 
-## `apt` Installs
+### `apt` Installs
 ```bash
 sudo apt install \
     build-essential \
@@ -28,8 +29,15 @@ sudo apt install \
     tmux \
     xclip
 ```
+### `exa` (pretty `ls`)
+```bash
+sudo add-apt-repository ppa:spvkgn/exa
+sudo apt update
+sudo apt install exa
+```
 
-## NVIDIA Driver
+
+### NVIDIA Driver
 1. Enter your GPU information [here](https://www.nvidia.com/download/index.aspx) to figure out which run file to download.
 2. `sudo apt purge nvidia*` if there were any drivers already installed on the machine.
 3. Reboot machine and enter TTY terminal with <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F2</kbd>
