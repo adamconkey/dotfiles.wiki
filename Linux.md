@@ -15,7 +15,8 @@ sudo dpkg -i google-chrome-stable_current.amd64.deb
 ```bash
 sudo snap install \
     slack \
-    spotify
+    spotify \ 
+    emacs --classic
 ```
 
 ## `apt` Installs
