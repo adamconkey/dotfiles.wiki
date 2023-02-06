@@ -25,6 +25,7 @@ sudo apt install \
     cargo \
     curl \
     git \
+    git-lfs \
     htop \
     texlive-full \
     tmux \
