@@ -63,6 +63,11 @@ Note it's possible to do an `apt` install, but I've had panic problems with that
 5. Follow the prompts until it succeeds, and reboot.
 
 ## SSH Keys
+### Create New SSH Key
 1. Do `ssh-keygen` and follow prompts, use defaults.
 2. Copy public key to clipboard: `xclip -sel c < ~/.ssh/id_rsa.pub`
 3. Add the key where you need it, e.g. GitHub
+### Copy Key to Remote for Password-less Login
+1. Do `ssh-copy-id ~/.ssh/id_rsa.pub user@remote`
+2. Enter your password for the remote host when asked.
+3. Now you should be able to connect via SSH without entering a password.
