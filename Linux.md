@@ -62,7 +62,7 @@ Note it's possible to do an `apt` install, but I've had panic problems with that
     ```
 5. Follow the prompts until it succeeds, and reboot.
 
-## SSH Keys
+## SSH
 ### Create New SSH Key
 1. Do `ssh-keygen` and follow prompts, use defaults.
 2. Copy public key to clipboard: `xclip -sel c < ~/.ssh/id_rsa.pub`
@@ -71,3 +71,11 @@ Note it's possible to do an `apt` install, but I've had panic problems with that
 1. Do `ssh-copy-id ~/.ssh/id_rsa.pub user@remote`
 2. Enter your password for the remote host when asked.
 3. Now you should be able to connect via SSH without entering a password.
+### SSH Server
+If you want to enable connecting to your machine via SSH:
+1. Install the SSH server: `sudo apt install openssh-server`
+2. Change the port to something other than 22 to thwart script kiddies:
+    1. `sudo emacs /etc/ssh/sshd_config`
+    2. Change the line `#Port 22` to `Port 5522` (i.e. uncomment and change the port number as desired)
+3. `sudo systemctl restart ssh`
+4. `sudo systemctl status ssh`. You should see it indicating it's actively running with the port you specified above.
