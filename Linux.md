@@ -34,7 +34,7 @@ sudo apt install \
 
 ### `cargo` Installs
 ```bash
-cargo install dutree
+cargo install dutree bat
 ```
 
 ### `exa` (pretty `ls`)
@@ -43,12 +43,6 @@ sudo add-apt-repository ppa:spvkgn/exa
 sudo apt update
 sudo apt install exa
 ```
-### `bat` (pretty `cat`)
-Note it's possible to do an `apt` install, but I've had panic problems with that, and `apt` will install it as `batcat` to avoid a name conflict, so it's best to just grab the deb manually:
-1. Download the latest version from [Releases](https://github.com/sharkdp/bat/releases) with a `_amd64.deb` extension.
-2. Install adapting to your version number: `sudo dpkg -i bat-musl_0.22.1_amd64.deb`
-
-
 
 ### NVIDIA Driver
 1. Enter your GPU information [here](https://www.nvidia.com/download/index.aspx) to figure out which run file to download.
