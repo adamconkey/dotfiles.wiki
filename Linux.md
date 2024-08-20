@@ -34,14 +34,7 @@ sudo apt install \
 
 ### `cargo` Installs
 ```bash
-cargo install dutree bat
-```
-
-### `exa` (pretty `ls`)
-```bash
-sudo add-apt-repository ppa:spvkgn/exa
-sudo apt update
-sudo apt install exa
+cargo install dutree bat exa
 ```
 
 ### NVIDIA Driver
